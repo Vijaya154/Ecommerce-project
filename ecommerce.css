@@ -1,0 +1,82 @@
+* {
+    margin: 0%;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+.navbar {
+     background-color: #f15183;
+}
+
+.navbar-brand {
+    width: 8%;
+}
+
+.nav-item .nav-link {
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.fa-bars {
+    color: white;
+}
+
+#home {
+    background-image: url('https://img.freepik.com/free-photo/supermarket-banner-with-food_23-2149500987.jpg?a1834ef17ffc260fdb21598c9dfbad&w=2000');
+    width: 99vw;
+    height: 70vh;
+    background-size: cover;
+    background-position: center;
+}
+
+.organic {
+    color: white;
+    font-weight: bold;
+    text-shadow: 2px 3px 4px black;
+}
+
+.aboutcontent {
+    padding: 2%;
+}
+
+.aboutcontent h1 {
+    color: rgb(208, 100, 61);
+}
+
+.aboutcontent p {
+    color: black;
+    line-height: 30px;
+}
+
+.d-block {
+    aspect-ratio: 3/1;
+}
+
+.fruit {
+    width: 50%;
+    /* aspect-ratio: 3/3; */
+}
+
+.input-group .input-group-text {
+    background-color: #ed6f95;
+    color: white;
+    font-weight: bold;
+    border-radius: 1opx;
+}
+
+#footer {
+    background-color: #f15183;
+    padding: 2%;
+}
+.links h5,p{
+    color: white;
+}
+.links h5{
+    text-decoration: 2px solid green underline;
+}
+.last .fa-brands{
+    color: white;
+    font-size: 30px;
+    margin-right: 1%;
+}
